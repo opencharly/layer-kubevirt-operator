@@ -11,7 +11,7 @@ Canonical files:
 
 - `charly.yml` — the `kubevirt-operator:` candy entity (no `skill:` entity
   present).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
 
 ## Load these skills first (R0)
@@ -58,6 +58,6 @@ repo's candy carries no `skill:` entity. The gap is recorded against
 
 Every change lands through a pull request gated by the org-required
 `charly/pr-validator`. The landing mechanics — the `feat/` branch, the PR-only
-rule, `CHANGELOG/` history, and the tag-on-merge CalVer — are owned by
+rule, `git log` history, and the tag-on-merge CalVer — are owned by
 `/charly-internals:git-workflow` and the umbrella `AGENTS.md` /
 `charly/AGENTS.md`; this signpost points at them and does not restate them.
